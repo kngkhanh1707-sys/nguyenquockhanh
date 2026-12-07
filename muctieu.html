@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kỹ năng & Mục tiêu - Nguyễn Quốc Khánh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="kiemTraDangNhap()">
+    <header class="kh-navbar">
+    <div class="kh-logo">Mục tiêu & Kỹ năng</div>
+    <nav class="kh-menu">
+        <a href="index.html" class="">Bản thân</a>
+        <a href="thpt.html" class="">Trường THPT</a>
+        <a href="sothich.html" class="">Sở thích</a>
+        <a href="thethao.html" class="">Thể thao</a>
+        <a href="muctieu.html" class="active">Mục tiêu & Kỹ năng</a>
+        <button class="kh-btn-logout" onclick="dangXuat()">Đăng xuất</button>
+    </nav>
+</header>
+    <main class="kh-container">
+        <section class="kh-page-header">
+            <h1>Kỹ năng của mình & Mục tiêu tương lai</h1>
+            <p>Định hướng học tập và phát triển nghề nghiệp trong ngành Công nghệ thông tin</p>
+        </section>
+
+        <div class="kh-grid-equal">
+            <div class="kh-card">
+                <h2>Kỹ năng chuyên môn</h2>
+                <div class="kh-bar-item">
+                    <div class="kh-bar-label"><span>HTML / CSS</span><span>85%</span></div>
+                    <div class="kh-bar-bg"><div class="kh-bar-fill" style="width: 85%;"></div></div>
+                </div>
+                <div class="kh-bar-item">
+                    <div class="kh-bar-label"><span>JavaScript cơ bản</span><span>75%</span></div>
+                    <div class="kh-bar-bg"><div class="kh-bar-fill" style="width: 75%;"></div></div>
+                </div>
+                <div class="kh-bar-item">
+                    <div class="kh-bar-label"><span>Cơ sở dữ liệu SQL</span><span>70%</span></div>
+                    <div class="kh-bar-bg"><div class="kh-bar-fill" style="width: 70%;"></div></div>
+                </div>
+                <div class="kh-bar-item">
+                    <div class="kh-bar-label"><span>Tin học văn phòng & Git</span><span>85%</span></div>
+                    <div class="kh-bar-bg"><div class="kh-bar-fill" style="width: 85%;"></div></div>
+                </div>
+            </div>
+
+            <div class="kh-card">
+                <h2>Kỹ năng mềm</h2>
+                <p>Bên cạnh kiến thức lập trình trên lớp, mình luôn rèn luyện các kỹ năng mềm cần thiết cho công việc sau này:</p>
+                <div class="kh-tags">
+                    <span class="kh-tag">Thuyết trình</span>
+                    <span class="kh-tag">Làm việc nhóm</span>
+                    <span class="kh-tag">Quản lý thời gian</span>
+                    <span class="kh-tag">Tự học & Tra cứu tài liệu</span>
+                    <span class="kh-tag">Tư duy giải quyết vấn đề</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="kh-card">
+            <h2>Mục tiêu tương lai</h2>
+            <div class="kh-timeline">
+                <div class="kh-timeline-item">
+                    <h3>Ngắn hạn: Hoàn thành tốt các học phần tại ĐH Hải Phòng</h3>
+                    <p>Đạt kết quả cao trong đồ án Thiết kế và lập trình ứng dụng web, giữ vững điểm trung bình tích lũy loại Khá - Giỏi.</p>
+                </div>
+                <div class="kh-timeline-item">
+                    <h3>Trung hạn: Thực tập vị trí Lập trình viên Web</h3>
+                    <p>Thành thạo thêm một framework hiện đại (ReactJS hoặc Laravel) và tham gia thực tập tại doanh nghiệp CNTT.</p>
+                </div>
+                <div class="kh-timeline-item">
+                    <h3>Dài hạn: Trở thành Kỹ sư phát triển phần mềm chuyên nghiệp</h3>
+                    <p>Xây dựng được nhiều sản phẩm phần mềm hữu ích, đóng góp giá trị thực tế cho cộng đồng và doanh nghiệp.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+   
+    <script src="auth.js"></script>
+</body>
+</html>

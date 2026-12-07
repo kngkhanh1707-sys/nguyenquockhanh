@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sở thích cá nhân - Nguyễn Quốc Khánh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="kiemTraDangNhap()">
+    <header class="kh-navbar">
+    <div class="kh-logo">Sở thích</div>
+    <nav class="kh-menu">
+        <a href="index.html" class="">Bản thân</a>
+        <a href="thpt.html" class="">Trường THPT</a>
+        <a href="sothich.html" class="active">Sở thích</a>
+        <a href="thethao.html" class="">Thể thao</a>
+        <a href="muctieu.html" class="">Mục tiêu & Kỹ năng</a>
+        <button class="kh-btn-logout" onclick="dangXuat()">Đăng xuất</button>
+    </nav>
+</header>
+    <main class="kh-container">
+        <section class="kh-page-header">
+            <h1>Những điều mình thích</h1>
+            <p>Những hoạt động giúp mình giải tỏa căng thẳng và nạp lại năng lượng sau giờ học</p>
+        </section>
+
+        <div class="kh-grid-3">
+            <div class="kh-hobby-box">
+                <h3>Lập trình Web</h3>
+                <p>Tự tay thiết kế giao diện và khám phá các hiệu ứng CSS hiện đại.</p>
+            </div>
+            <div class="kh-hobby-box">
+                <h3>Nghe nhạc</h3>
+                <p>Thích nghe nhạc Lo-fi và Acoustic khi học bài hoặc code vào buổi tối.</p>
+            </div>
+            <div class="kh-hobby-box">
+                <h3>Chơi game</h3>
+                <p>Giải trí cùng bạn bè cuối tuần qua các tựa game chiến thuật, đồng đội.</p>
+            </div>
+            <div class="kh-hobby-box">
+                <h3>Đọc sách</h3>
+                <p>Đọc sách về tư duy công nghệ và phát triển kỹ năng bản thân.</p>
+            </div>
+            <div class="kh-hobby-box">
+                <h3>Xem phim</h3>
+                <p>Yêu thích các bộ phim khoa học viễn tưởng và hành động kịch tính.</p>
+            </div>
+            <div class="kh-hobby-box">
+                <h3>Du lịch & Khám phá</h3>
+                <p>Dạo quanh các cung đường đẹp ở Hải Phòng và thưởng thức ẩm thực địa phương.</p>
+            </div>
+        </div>
+
+            <div class="kh-card">
+                <h2>Cuốn sách & Playlist yêu thích</h2>
+                <p><strong>Sách yêu thích:</strong> <em>Nhà Giả Kim</em> (Paulo Coelho) – Truyền cảm hứng kiên trì theo đuổi ước mơ tuổi trẻ.</p>
+                <br>
+                <p><strong>Playlist "gu" của mình:</strong></p>
+                <div class="kh-tags">
+                    <span class="kh-tag">Lo-fi Coding</span>
+                    <span class="kh-tag">Nhạc trẻ Acoustic</span>
+                    <span class="kh-tag">Chill cuối tuần</span>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mái trường THPT Lý Thái Tổ - Nguyễn Quốc Khánh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="kiemTraDangNhap()">
+    <header class="kh-navbar">
+    <div class="kh-logo">Trường THPT Lý Thái Tổ</div>
+    <nav class="kh-menu">
+        <a href="index.html" class="">Bản thân</a>
+        <a href="thpt.html" class="active">Trường THPT</a>
+        <a href="sothich.html" class="">Sở thích</a>
+        <a href="thethao.html" class="">Thể thao</a>
+        <a href="muctieu.html" class="">Mục tiêu & Kỹ năng</a>
+        <button class="kh-btn-logout" onclick="dangXuat()">Đăng xuất</button>
+    </nav>
+</header>
+    <main class="kh-container">
+        <section class="kh-page-header">
+            <h1>Mái trường của tôi – THPT Lý Thái Tổ</h1>
+            <p>Nơi lưu giữ những kỷ niệm đẹp nhất thời học sinh cấp 3</p>
+        </section>
+
+        <div class="kh-card">
+            <h2>Giới thiệu về Trường THPT Lý Thái Tổ</h2>
+            <p>Mình từng theo học 3 năm cấp 3 tại <strong>Trường THPT Lý Thái Tổ</strong>. Đây không chỉ là nơi trang bị cho mình nền tảng kiến thức vững chắc để bước vào giảng đường Đại học Hải Phòng, mà còn là nơi có những người bạn thân thiết và thầy cô luôn tận tâm dìu dắt.</p>
+            <div class="kh-tags">
+                <span class="kh-tag">Hải Phòng</span>
+                <span class="kh-tag">THPT Lý Thái Tổ</span>
+                <span class="kh-tag">Khối Tự Nhiên: Toán - Lý - Anh</span>
+            </div>
+        </div>
+
+        <div class="kh-grid-3">
+            <div class="kh-photo-card">
+                <img src="images/truong1.jpg" alt="Cổng trường THPT Lý Thái Tổ">
+                <span>Cổng trường THPT Lý Thái Tổ</span>
+            </div>
+            <div class="kh-photo-card">
+                <img src="images/truong2.jpg" alt="Sân trường kỷ niệm">
+                <span>Kỷ niệm ngày 20/11 tặng thầy cô</span>
+            </div>
+            <div class="kh-photo-card">
+                <img src="images/truong3.jpg" alt="Tập thể lớp">
+                <span>Đạt thành tích trong công tác đoàn</span>
+            </div>
+        </div>
+
+        <div class="kh-grid-equal">
+            <div class="kh-card">
+                <h2>Dấu mốc ba năm cấp 3</h2>
+                <div class="kh-timeline">
+                    <div class="kh-timeline-item">
+                        <h3>Năm lớp 10 – Ngày đầu nhập học</h3>
+                        <p>Bỡ ngỡ làm quen với môi trường THPT Lý Thái Tổ, thầy cô và những người bạn mới.</p>
+                    </div>
+                    <div class="kh-timeline-item">
+                        <h3>Năm lớp 11 – Bứt phá học tập</h3>
+                        <p>Tham gia tích cực các phong trào đoàn trường và đạt kết quả tốt các môn tự nhiên.</p>
+                    </div>
+                    <div class="kh-timeline-item">
+                        <h3>Năm lớp 12 – Chinh phục cánh cửa Đại học</h3>
+                        <p>Ôn thi tốt nghiệp THPT và chính thức trúng tuyển ngành CNTT Đại học Hải Phòng.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="kh-card">
+                <h2>Hoạt động đã tham gia</h2>
+                <ul class="kh-info-list">
+                    <li><strong>Giải bóng đá học sinh:</strong> Tham gia đội bóng của lớp giao lưu nhân dịp 26/3.</li>
+                    <li><strong>Văn nghệ chào mừng 20/11:</strong> Đóng góp tiết mục tri ân thầy cô giáo.</li>
+                    <li><strong>Câu lạc bộ Tin học trẻ:</strong> Tìm hiểu lập trình cơ bản ngay từ bậc phổ thông.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+    <script src="auth.js"></script>
+</body>
+</html>

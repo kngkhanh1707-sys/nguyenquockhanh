@@ -1,0 +1,388 @@
+/* Giao dien Ocean Blue - Nguyen Quoc Khanh */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* Thanh menu ngang phia tren */
+.kh-navbar {
+    background-color: #0f172a;
+    color: #ffffff;
+    padding: 14px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.15);
+}
+
+.kh-logo {
+    font-size: 18px;
+    font-weight: 700;
+    color: #38bdf8;
+    letter-spacing: 0.5px;
+}
+
+.kh-menu {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.kh-menu a {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.kh-menu a:hover,
+.kh-menu a.active {
+    background-color: #0284c7;
+    color: #ffffff;
+}
+
+.kh-btn-logout {
+    background-color: #ef4444;
+    color: #ffffff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.kh-btn-logout:hover {
+    background-color: #dc2626;
+}
+
+/* Khung noi dung chinh */
+.kh-container {
+    max-width: 1050px;
+    margin: 28px auto;
+    padding: 0 20px;
+}
+
+.kh-page-header {
+    background: linear-gradient(135deg, #0f172a, #0284c7);
+    color: #ffffff;
+    padding: 28px 32px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+
+.kh-page-header h1 {
+    font-size: 26px;
+    margin-bottom: 6px;
+}
+
+.kh-page-header p {
+    color: #e0f2fe;
+    font-size: 15px;
+}
+
+/* Luoi chia cot */
+.kh-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.kh-grid-equal {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.kh-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+    .kh-grid-2, .kh-grid-equal, .kh-grid-3 {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* The noi dung */
+.kh-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 22px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    margin-bottom: 20px;
+}
+
+.kh-card h2 {
+    font-size: 18px;
+    color: #0f172a;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e0f2fe;
+}
+
+.kh-avatar {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 14px;
+}
+
+.kh-info-list {
+    list-style: none;
+}
+
+.kh-info-list li {
+    padding: 8px 0;
+    border-bottom: 1px dashed #e2e8f0;
+    font-size: 14px;
+}
+
+.kh-info-list li:last-child {
+    border-bottom: none;
+}
+
+/* Nhan tag */
+.kh-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.kh-tag {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Thanh tien do */
+.kh-bar-item {
+    margin-bottom: 14px;
+}
+
+.kh-bar-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.kh-bar-bg {
+    background-color: #e2e8f0;
+    height: 10px;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.kh-bar-fill {
+    background-color: #0284c7;
+    height: 100%;
+    border-radius: 999px;
+}
+
+/* Timeline doc */
+.kh-timeline {
+    border-left: 3px solid #0284c7;
+    padding-left: 18px;
+    margin-left: 6px;
+}
+
+.kh-timeline-item {
+    position: relative;
+    margin-bottom: 18px;
+}
+
+.kh-timeline-item::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    background-color: #0284c7;
+    border-radius: 50%;
+    position: absolute;
+    left: -25px;
+    top: 5px;
+}
+
+.kh-timeline-item h3 {
+    font-size: 15px;
+    color: #0369a1;
+}
+
+.kh-timeline-item p {
+    font-size: 14px;
+    color: #475569;
+}
+
+/* The anh ky niem */
+.kh-photo-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.kh-photo-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.kh-photo-card span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+/* The so thich & the thao */
+.kh-hobby-box {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-top: 4px solid #0284c7;
+    border-radius: 10px;
+    padding: 18px;
+    text-align: center;
+}
+
+.kh-hobby-icon {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.kh-hobby-box h3 {
+    font-size: 16px;
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+.kh-hobby-box p {
+    font-size: 13px;
+    color: #475569;
+}
+
+/* Trang dang nhap */
+.kh-login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0f172a, #0369a1);
+    padding: 20px;
+}
+
+.kh-login-box {
+    background: #ffffff;
+    width: 100%;
+    max-width: 400px;
+    padding: 32px;
+    border-radius: 14px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.kh-login-box h1 {
+    font-size: 24px;
+    color: #0f172a;
+    margin-bottom: 6px;
+    text-align: center;
+}
+
+.kh-login-sub {
+    text-align: center;
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 22px;
+}
+
+.kh-form-group {
+    margin-bottom: 16px;
+}
+
+.kh-form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.kh-form-group input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.kh-btn-submit {
+    width: 100%;
+    padding: 11px;
+    background-color: #0284c7;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.kh-btn-submit:hover {
+    background-color: #0369a1;
+}
+
+.kh-demo-hint {
+    margin-top: 16px;
+    background-color: #f1f5f9;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #334155;
+    text-align: center;
+}
+
+.kh-error-msg {
+    display: none;
+    color: #dc2626;
+    background: #fee2e2;
+    padding: 8px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.kh-footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+    font-size: 13px;
+}
